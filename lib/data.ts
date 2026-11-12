@@ -11,7 +11,7 @@ export const profile = {
   email: "Shemhabbal@gmail.com",
   linkedin: "https://www.linkedin.com/in/sami-habbal-aaa2072a8",
   github: "https://github.com/SamiHabbal",
-  resume: "/Resume_Copy_-4.pdf",
+  resume: "/Resume__Copy_-4.pdf",
   // Square photo in public/images/ — set to null to show the "SH" initials instead
   photo: "/images/Website_photo.png" as string | null,
   openTo: "Open to co-op & internship opportunities",
