@@ -13,7 +13,7 @@ export const profile = {
   github: "https://github.com/SamiHabbal",
   resume: "/Sami_Habbal_Resume.pdf",
   // Square photo in public/images/ — set to null to show the "SH" initials instead
-  photo: "/images/Portfolio_photo.png" as string | null,
+  photo: "/images/Website_photo.png" as string | null,
   openTo: "Open to co-op & internship opportunities",
 };
 
