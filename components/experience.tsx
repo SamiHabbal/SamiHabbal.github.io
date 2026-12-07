@@ -1,5 +1,6 @@
 import SectionHeading from "@/components/section-heading";
 import { experience, leadership } from "@/lib/data";
+import Image from "next/image";
 
 export default function Experience() {
   return (
@@ -65,6 +66,32 @@ export default function Experience() {
               <p className="mt-3 text-sm text-neutral-400">{l.detail}</p>
             </div>
           ))}
+        </div>
+        <div className="mt-8 grid gap-4 md:grid-cols-3">
+          {/* Left */}
+          <Image
+            src="/images/AIClub_Event.png"
+            alt="AI Club LLM Event"
+            width={800}
+            height={500}
+            className="mt-8 w-90 rounded-2xl border border-white/10 object-cover"
+          />
+          {/* Middle */}
+          <Image
+            src="/images/Jarvis_AI_Photo.png"
+            alt="Toronto Tech Expo photo"
+            width={800}
+            height={500}
+            className="mt-8 mx-auto w-90 rounded-2xl border border-white/10 object-cover"
+          />
+          {/* Right */}
+          <Image
+            src="/images/CIRC_Photo.jpg"
+            alt="CIRC photo"
+            width={800}
+            height={500}
+            className="mt-8 ml-auto w-90 rounded-2xl border border-white/10 object-cover"
+          />
         </div>
       </div>
     </section>
